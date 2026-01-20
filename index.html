@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="logo">MyWebsite</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <h1>Welcome to My Landing Page</h1>
+    <p>Building interactive and modern web experiences</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+      We are a creative web development team focused on building
+      responsive, modern, and user-friendly websites.
+    </p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section gray">
+    <h2>Our Services</h2>
+
+    <div class="services-container">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Responsive and modern websites.</p>
+      </div>
+
+      <div class="card">
+        <h3>UI/UX Design</h3>
+        <p>Clean and user-friendly designs.</p>
+      </div>
+
+      <div class="card">
+        <h3>SEO Optimization</h3>
+        <p>Improve your website visibility.</p>
+      </div>
+
+      <div class="card">
+        <h3>Content Creation</h3>
+        <p>Engaging content for your audience.</p>
+      </div>
+
+      <div class="card">
+        <h3>Support & Maintenance</h3>
+        <p>Website updates and security.</p>
+      </div>
+
+      <div class="card">
+        <h3>Digital Marketing</h3>
+        <p>Promote your brand online.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: example@email.com</p>
+  </section>
+<script>
+  // Select the navbar
+  const navbar = document.getElementById('navbar');
+
+  // Listen for scrolling
+  window.addEventListener('scroll', () => {
+    // If user scrolls more than 50px from top
+    if (window.scrollY > 50) {
+      navbar.classList.add('scrolled'); // add the 'scrolled' class
+    } else {
+      navbar.classList.remove('scrolled'); // remove class if scroll is less
+    }
+  });
+</script>
+
+</body>
+</html>
